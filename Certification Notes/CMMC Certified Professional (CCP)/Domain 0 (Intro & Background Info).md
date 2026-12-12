@@ -9,7 +9,7 @@ This is the direct link to the application: https://cyberab.org/CCP-Registration
 
 # Intro
 Level 1: Federal Contract Information (FCI):
-* Proveded from the gov. under contract not for public relase
+* Provided from the gov. under contract not for public relase
 * Self attestation per NIST SP 800-171A
 * 6 of 15 requirements [but 17 in NIST]
   * Access Control (AC)
