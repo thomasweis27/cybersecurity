@@ -40,4 +40,4 @@ The last challenge asked which stock showed abnormal trading behavior. I loaded 
 - Knowing what an attack looks like, such as the Shellshock signature, turns hunting into a simple search.
 - pandas made the structured data, like the packet CSV and the stock log, much faster to work with than line-by-line parsing.
 
-Scripts: [Log Analysis Python Scripts](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Log%20Analysis%20Python%20Scripts)
+Scripts: [Log Analysis Python Scripts](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Log%20Analysis%20Python%20Scripts)

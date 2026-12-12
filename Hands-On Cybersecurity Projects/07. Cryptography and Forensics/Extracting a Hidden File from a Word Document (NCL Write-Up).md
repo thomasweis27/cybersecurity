@@ -28,4 +28,4 @@ In the extracted media folder, I found the four expected images next to the extr
 - Many modern formats, including `.docx`, `.xlsx` and `.pptx`, are ZIP containers. Unpacking them shows content the application hides.
 - Looking at raw strings first gave me a map of the file before I changed anything.
 
-Source notes: [Forensics guide](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Forensics.md)
+Source notes: [Forensics guide](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Forensics.md)

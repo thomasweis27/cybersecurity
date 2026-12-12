@@ -34,4 +34,4 @@ This doesn't solve every steganography challenge, since some hide data in the pi
 - Known flag formats are a useful search key when sorting through raw data.
 - Try the simplest inspection first, and save specialized tools for when it fails.
 
-Source notes: [Cryptography guide](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Cryptography.md)
+Source notes: [Cryptography guide](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Cryptography.md)

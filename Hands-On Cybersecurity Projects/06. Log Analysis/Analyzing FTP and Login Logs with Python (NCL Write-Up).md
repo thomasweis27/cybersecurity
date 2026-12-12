@@ -37,6 +37,6 @@ One challenge supplied a SQLite file, which I had no local program to open. Rath
 - Small single-purpose scripts were quicker to write and check than one large program.
 - Combining a quick script with an existing tool often beat writing everything myself.
 
-Scripts: [bytesCounter.py](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/bytesCounter.py) · [nameSeporator.py](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/nameSeporator.py) · [datesExtractor.py](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/datesExtractor.py) · [uniqueIPsPerName.py](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/uniqueIPsPerName.py)
+Scripts: [bytesCounter.py](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/bytesCounter.py) · [nameSeporator.py](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/nameSeporator.py) · [datesExtractor.py](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/datesExtractor.py) · [uniqueIPsPerName.py](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/NCL%20Python%20Scripts/uniqueIPsPerName.py)
 
-Source notes: [Log Analysis guide](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Log%20Analysis.md)
+Source notes: [Log Analysis guide](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Log%20Analysis.md)
