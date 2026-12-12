@@ -26,7 +26,7 @@ Kali Linux [Shadow File]
 For more information on shadow files see: https://www.cyberciti.biz/faq/understanding-etcshadow-file/
 
 Shadow file password entry layout:
-```user:$pass_type&salt&hash:last[date]changed:Min[length]:Max[lenght]:Warn:Inactive:Expire```
+```user:$pass_type&salt&hash:last[date]changed:Min[length]:Max[length]:Warn:Inactive:Expire```
 
 Password Types:
 ```
@@ -78,7 +78,7 @@ Sometimes there are some challenges where some of the password is known but not 
 Sometimes a challenge requires you to make a wordlist to run HashCat against. Making this wordlist can be challenging, however, there's usually a starting point. Here's an example of a Python file I've made to create a celebrity wordlist. We will start by installing the Wikipedia API with the following code: </br>
 ```!pip install wikipedia-api```</br></br>
 
-I used Google Colab as my coding medium. The ```!`` at the beginning of the line shows that this is to be run as a terminal line of code instead of as a Python file. </br></br>The code below is used to create a basic wordlist of names and so fourth. This won't be enough but this is a good starting point.
+I used Google Colab as my coding medium. The ```!`` at the beginning of the line shows that this is to be run as a terminal line of code instead of as a Python file. </br></br>The code below is used to create a basic wordlist of names and so forth. This won't be enough but this is a good starting point.
 
 ```
 import wikipediaapi
