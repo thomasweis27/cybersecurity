@@ -20,4 +20,4 @@ One question asked who issued Cyber Skyline's SSL certificate. I opened the site
 - The challenge title or wording often names the tool to use.
 - Looking up an unfamiliar term first was faster, and more accurate, than guessing.
 
-Source notes: [Open Source Intelligence guide](../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Open%20Source%20Intelligence.md)
+Source notes: [Open Source Intelligence guide](../../National%20Cyber%20League%20%28NCL%29/Guides%20%26%20Python%20Scripts/Open%20Source%20Intelligence.md)
